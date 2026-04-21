@@ -79,7 +79,12 @@ fun DemoScreen(app: Application) {
             )
 
             SoapSummaryCard(
-                soapText = ui.noteSoap
+                patientOverview = ui.patientOverview,
+                medications = ui.soapMedications,
+                plan = ui.soapPlan,
+                subjective = ui.additionalSubjective,
+                objective = ui.additionalObjective,
+                assessment = ui.additionalAssessment
             )
 
             DetailCard(

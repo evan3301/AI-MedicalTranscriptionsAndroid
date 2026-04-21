@@ -1,13 +1,13 @@
 package com.example.transcriptiveai.network
 
+import com.example.transcriptiveai.NoteCreateRequest
+import com.example.transcriptiveai.NoteCreateResponse
+import com.example.transcriptiveai.NoteResultsResponse
+import com.example.transcriptiveai.NoteStatusResponse
+import com.example.transcriptiveai.TrainDataResponse
+import com.example.transcriptiveai.TrainRunResponse
 import okhttp3.MultipartBody
-import retrofit2.http.Body
-import retrofit2.http.GET
-import retrofit2.http.Multipart
-import retrofit2.http.POST
-import retrofit2.http.Part
-import retrofit2.http.Path
-import retrofit2.http.Query
+import retrofit2.http.*
 
 interface ApiService {
     @Multipart
@@ -27,5 +27,5 @@ interface ApiService {
     suspend fun getNoteStatus(@Path("noteId") noteId: String): NoteStatusResponse
 
     @GET("/notes/{noteId}/results")
-    suspend fun getNoteResults(@Path("noteId") noteId: String): Map<String, Any?> // safer than strict model
+    suspend fun getNoteResults(@Path("noteId") noteId: String): NoteResultsResponse
 }
