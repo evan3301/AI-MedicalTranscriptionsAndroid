@@ -1,4 +1,4 @@
-package com.example.transcriptiveai
+package com.example.transcriptiveai.network
 
 data class TrainDataResponse(
     val dataset_id: String,

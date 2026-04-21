@@ -1,5 +1,6 @@
-package com.example.transcriptiveai
+package com.example.transcriptiveai.network
 
+import com.example.transcriptiveai.network.ApiService
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
